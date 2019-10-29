@@ -1,0 +1,23 @@
+# Breve descrizione dell'idea
+
+Ho comprato un appartamento in centro, molto spazioso e con due balconi con una bellissima vista sul paesaggio urbano.
+
+L'interno, al contrario, è tutto da ristrutturare: dalle pareti, al bagno e anche l'ingresso mi piacerebbe che fosse più accogliente.
+
+Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto spaziosa. Inoltre non può mancare il soggiorno e visto che lavoro come informatico da casa avrò bisogno di una piccola stanza per il mio personale ufficio.
+
+# Benefici attesi dalla sua realizzazione
+1.Rispettare i miei gusti.
+2.Ufficio con tutto il necessario per poter lavorare.
+3.Cucina completa.
+4.Camera da letto che rispetti i miei gusti.
+5.Televisore curvo di fronte ad un divano di medie dimensioni.
+
+
+# Obiettivi del progetto
+
+1.Camera da letto con armadio per contenere il guardaroba.
+2.Soggiorno con divano e televisore.
+3.Bagno con Lavatrice.
+4.Cucina completa(piano cottura, lavastoviglie, frigorifero, dispense) con un tavolo. 
+
