@@ -56,4 +56,18 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 
 # Ambito di progetto
 
+[WBS](https://github.com/Jacopo-Guidetti-Peano-5C/GPO-ristrutturazione-appartamento/blob/master/5dc12519d85f4545ba216770%20detailed.pdf)
 
+# Analisi dei rischi
+
+1. Bisogna tenere conto di alcune possibili dimenticanze o imprevisti che possono far lievitare tempi e costi.
+
+2. Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti.
+
+3. Potrebbe non rispecchiare i miei gusti e quindi aumentare i tempi e costi.
+
+# Piano logico temporale
+
+# Piano dei costi
+
+Architetto 6%
