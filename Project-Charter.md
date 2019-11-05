@@ -71,3 +71,7 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 # Piano dei costi
 
 Architetto 6%
+Cucina nuova 860€
+Impianto idraulico 10€ al mᒾ
+Fibra ottica 30€ al mese
+
