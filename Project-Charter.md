@@ -68,6 +68,9 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 
 # Piano logico temporale
 
+![Software Development](https://user-images.githubusercontent.com/56298523/68206275-a816f980-ffcc-11e9-9bdf-c63803e8d41d.png)
+
+
 # Piano dei costi
 
 Architetto 6%
