@@ -87,7 +87,6 @@ lavatrice 318€
 
 televisore samsung curvo 540€
 
-estensione impianto elettrico 2500€
 
 Fibra ottica installazione gratuita.
 
