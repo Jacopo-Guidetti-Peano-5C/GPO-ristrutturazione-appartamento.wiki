@@ -21,7 +21,7 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 
 # Obiettivi del progetto
 
-1.Camera da letto con armadio per contenere il guardaroba.
+1.Camera da letto con armadio matrimoniale per contenere il guardaroba.
 
 2.Soggiorno con divano e televisore.
 
@@ -33,7 +33,9 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 
 6.Fibra ottica.
 
-7.Realizzato in 7 mesi.
+7.Ufficio provvisto di scrivania,computer,archivio per contenere i documenti cartacei e poltrona per lavorare comodamente
+
+8.Realizzato in 7 mesi.
 
 # STAKEHOLDERs
 
@@ -45,7 +47,7 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 
 3.Azienda edile: ristrutturazione S.r.l.
 
-4.Finanzieri: Genitori, banca
+4.Finanzieri: Banca
 
 5.Permessi: comune e condominio
 
@@ -73,11 +75,21 @@ Dovrò convivere con la mia compagna quindi ho bisogno di una stanza da letto sp
 
 # Piano dei costi
 
-Architetto 6%
+Costo azienda edile e immobiliare = 6000€
 
-Cucina nuova 860€
+Architetto 6%  = 360€
 
-Impianto idraulico 10€ al mᒾ
+Cucina nuova 950€ (lavastoviglie inclusa).
 
-Fibra ottica 30€ al mese
+Impianto idraulico 10€ al m^2 = 2000 €.
+
+lavatrice 318€
+
+televisore samsung curvo 540€
+
+estensione impianto elettrico 2500€
+
+Fibra ottica installazione gratuita.
+
+# Milestones
 
