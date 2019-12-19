@@ -92,3 +92,14 @@ Fibra ottica installazione gratuita.
 
 # Milestones
 
+1. Planimetria
+
+2. Progettazione
+
+3. Permessi
+
+4. Finanziamento
+
+5. Azienda edile
+
+6. Internet provider
